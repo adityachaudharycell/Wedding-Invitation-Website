@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Caveat:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+   
 }
 
 html {
@@ -29,31 +31,37 @@ body {
 .heading {
     position: absolute;
     top: 7%;
-    right: 5%;
+    right: 3%;
     width: 65%;
     text-align: center;
     z-index: 2;
 }
 
 .intro {
-    font-family: Arial, sans-serif;
+    /* font-family: Arial, sans-serif; */
+    /* font-family: "Poppins", sans-serif; */
+    font-family: "Agrave Pro", cursive;
     font-size: clamp(20px, 6vw, 30px);
     margin-bottom: 8px;
 }
 
 .heading h1 {
     color: #f4aa79;
-    font-size: clamp(43px, 12vw, 75px);
+    font-family: "Caveat", cursive;
+    font-size: clamp(43px, 16vw, 75px);
     line-height: 0.95;
 }
 
 .heading h2 {
+    font-family: "Agrave Pro", cursive;
     color: #f4aa79;
     font-size: 42px;
 }
 
 .event {
-    font-family: Arial, sans-serif;
+    /* font-family: "Caveat", cursive; */
+    font-family: "Agrave Pro", cursive;
+    
     font-size: clamp(19px, 5vw, 29px);
     margin-top: 8px;
 }
@@ -73,30 +81,52 @@ body {
     object-position: bottom left;
 }
 
-.details {
+.details  {
     position: absolute;
     right: 5%;
-    bottom: 20%;
+    bottom: 30%;
     width: 43%;
     text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: clamp(18px, 5vw, 28px);
-    line-height: 1.5;
+    /* font-family: Arial, sans-serif; */
+    /* font-family: "Poppins", sans-serif; */
+     /* font-family: "Agrave Pro", cursive; */
+    /* font-family: "Playfair Display", serif; */
+    font-family: "Caveat", cursive;
+    font-size: clamp(18px, 7vw, 29px);
+    line-height: 2;
 }
 
 .venue {
-    margin-top: 35px;
-    font-size: 10px;
+    position: absolute;
+    right: 5%;
+    bottom: 10%;
+    width: 43%;
+    text-align: center;
+    /* font-family: Arial, sans-serif; */
+     /* font-family: "Agrave Pro", cursive; */
+   /* font-family: "Playfair Display", serif; */
+   font-family: "Caveat", cursive;
+    font-size: clamp(18px, 5vw, 28px);
+    line-height: 1.5;
+
+    
+    /* margin-top: 35px;
+    font-size: 10px; */
 }
 
-.scroll-text {
+div a {
+    text-decoration: none;
+    color: #f4b85d;
+}
+
+.scroll-text  {
     position: absolute;
     bottom: 12px;
     width: 100%;
     text-align: center;
     font-size: 13px;
     color: #f4b85d;
-    font-family: Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
     animation: move 1.5s infinite;
 }
 
@@ -124,7 +154,7 @@ body {
 }
 
 .welcome {
-    font-family: Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 16px;
     line-height: 1.6;
     margin-bottom: 35px;
@@ -182,8 +212,8 @@ footer {
     border-top: 1px solid #d9a45c;
 }
 
-footer > p {
-    font-family: Arial, sans-serif;
+footer > p a {
+    font-family: "Poppins", sans-serif;
     margin-bottom: 10px;
 }
 
@@ -197,9 +227,9 @@ footer h2 {
     font-family: Arial, sans-serif;
 }
 
-.made-by p {
-    font-size: 13px;
-    color: #e9c9a4;
+.made-by p  {
+    font-size: 13px; 
+     color: #e9c9a4;
 }
 
 .made-by h3 {
@@ -220,7 +250,7 @@ footer h2 {
 @media (max-width: 360px) {
     .heading {
         top: 6%;
-        right: 3%;
+        right: 7%;
         width: 68%;
     }
 
@@ -232,7 +262,12 @@ footer h2 {
     .details {
         right: 2%;
         width: 43%;
-        bottom: 18%;
+        bottom: 30%;
+    }
+    .venue {
+        right: 2%;
+        width: 43%; 
+        bottom: 13%;
     }
 }
 
@@ -257,4 +292,5 @@ footer h2 {
 
 #musicBtn:hover {
     background: #b8962e;
+
 }
